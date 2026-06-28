@@ -1,0 +1,22 @@
+carrierId|carrierName|fleetType|shipmentId|packageType|ecoPriorityScore|dispatchDate|estimatedTransitTime|carbonTaxCost
+
+CR001|Pos Laju|Electric Van|SHP001|Standard Electronics|5|2026-06-02|8 hours|320.00
+CR002|J&T Express|Hybrid Truck|SHP002|Perishables|4|2026-06-02|9 hours|350.00
+CR003|Ninja Van|Electric Van|SHP003|Bulk Apparel|5|2026-06-03|7 hours|270.00
+CR004|DHL eCommerce|Hybrid Truck|SHP004|Hazardous Materials|2|2026-06-03|16 hours|900.00
+CR005|GDex|Hybrid Truck|SHP005|Standard Electronics|5|2026-06-03|11 hours|460.00
+CR006|City-Link Express|Freight Train|SHP006|Perishables|4|2026-06-04|15 hours|780.00
+CR007|Skynet Express|Hybrid Truck|SHP007|Bulk Apparel|3|2026-06-04|12 hours|560.00
+CR008|BEST Express|Electric Van|SHP008|Standard Electronics|5|2026-06-04|7 hours|310.00
+CR009|Nationwide Express|Hybrid Truck|SHP009|Perishables|4|2026-06-05|10 hours|360.00
+CR010|Flash Express|Electric Van|SHP010|Standard Electronics|5|2026-06-05|8 hours|300.00
+CR011|ABX Express|Hybrid Truck|SHP011|Bulk Apparel|3|2026-06-06|12 hours|540.00
+CR012|Shopee Express|Electric Van|SHP012|Perishables|4|2026-06-06|6 hours|250.00
+CR013|Pos Laju|Electric Van|SHP013|Standard Electronics|5|2026-06-07|9 hours|330.00
+CR014|J&T Express|Hybrid Truck|SHP014|Perishables|4|2026-06-07|8 hours|340.00
+CR015|Ninja Van|Electric Van|SHP015|Bulk Apparel|3|2026-06-08|7 hours|280.00
+CR016|DHL eCommerce|Hybrid Truck|SHP016|Standard Electronics|5|2026-06-08|15 hours|920.00
+CR017|GDex|Hybrid Truck|SHP017|Perishables|4|2026-06-09|9 hours|350.00
+CR018|City-Link Express|Freight Train|SHP018|Bulk Apparel|3|2026-06-09|14 hours|800.00
+CR019|Skynet Express|Hybrid Truck|SHP019|Standard Electronics|5|2026-06-10|10 hours|480.00
+CR020|BEST Express|Electric Van|SHP020|Perishables|4|2026-06-10|7 hours|290.00

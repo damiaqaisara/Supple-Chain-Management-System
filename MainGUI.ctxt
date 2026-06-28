@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=MainGUI
+comment1.params=
+comment1.target=MainGUI()
+comment2.params=e
+comment2.target=void\ windowClosing(java.awt.event.WindowEvent)
+comment3.params=text
+comment3.target=RoundedButton\ createButton(java.lang.String)
+comment4.params=e
+comment4.target=void\ mouseEntered(java.awt.event.MouseEvent)
+comment5.params=e
+comment5.target=void\ mouseExited(java.awt.event.MouseEvent)
+comment6.params=title\ content
+comment6.target=void\ showOutput(java.lang.String,\ java.lang.String)
+comment7.params=e
+comment7.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment8.params=args
+comment8.target=void\ main(java.lang.String[])
+comment9.params=
+comment9.target=void\ run()
+numComments=10
